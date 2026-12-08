@@ -5,11 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node node server/index.js",
-    "dev:web": "node init && vite",
-    "dev:api": "node init && node server/index.js",
-    "build": "node init && tsc -b && vite build",
-    "lint": "oxlint",
-    "preview": "vite preview"
+    "dev:web": "node init && vite"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
